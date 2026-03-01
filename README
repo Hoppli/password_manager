@@ -1,0 +1,65 @@
+# CLI Password Manager (Rust Demo)
+
+A simple CLI password manager written in Rust. **For learning and demo purposes only.**
+
+> ⚠️ **Warning:** This project is not safe for storing real passwords.  
+> Key derivation uses SHA256 without salt and is vulnerable to brute-force attacks. Do not use for real passwords.
+
+---
+
+## Features
+
+- Encrypt and decrypt data (strings or serialized structs) using AES-256-GCM
+- Save and load encrypted data from JSON files
+- Tested with basic strings, empty strings, and custom structs
+- CLI ready via `main.rs`
+- Fully open for modification, experimentation, and TUI enhancements
+
+---
+
+## Installation
+
+1. Clone the repository:
+
+git clone https://github.com/yourusername/yourrepo.git
+cd yourrepo
+
+2. Build the project using Cargo:
+
+cargo build --release
+
+3. Run the CLI:
+
+cargo run
+
+## Usage
+
+Currently, the CLI allows you to:
+
+Encrypt strings or JSON-serializable structs
+Decrypt previously encrypted data
+Save to or load from a file
+
+Future enhancements may include a TUI (text-based interface) and more robust key derivation.
+
+## Contributing
+
+This project is open for experimentation! Feel free to fork, modify, or improve:
+Add a proper KDF (Argon2, PBKDF2, etc.)
+Add salts and versioning for keys
+Implement a TUI interface
+Improve CLI usability
+
+## Running Tests
+
+Run all tests with:
+
+cargo test
+
+This covers encryption/decryption roundtrip, empty strings, complex structs, wrong password handling, and file save/load functionality.
+
+## License
+
+This project is licensed under the MIT License – see the LICENSE file for details.
+
+ 
