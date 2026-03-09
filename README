@@ -21,8 +21,8 @@ A simple CLI password manager written in Rust. **For learning and demo purposes 
 
 1. Clone the repository:
 
-git clone https://github.com/yourusername/yourrepo.git
-cd yourrepo
+git clone https://github.com/Hoppli/rustword_manager
+cd rustword_manager
 
 2. Build the project using Cargo:
 
